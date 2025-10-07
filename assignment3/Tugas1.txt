@@ -1,0 +1,69 @@
+Tugas1
+Jawablah soal-soal dibawah ini dalam sebuah file yang bernama Tugas1.txt
+1. Jelaskan multidimensional arrays dan berikan contoh.
+2. Sebutkan dan jelaskan 13 method-method string dalam Java
+3. . Sebutkan 2 keuntungan Immutability dalam Java.
+
+jawab:
+
+1. Array multidimensi adalah array yang memiliki lebih dari satu dimensi, artinya setiap elemennya bisa berupa array lain.
+Jenis yang paling sering digunakan adalah array dua dimensi, yang bentuknya seperti tabel dengan baris dan kolom.
+
+contoh:
+
+int[][] angka = {
+    {1, 2, 3},
+    {4, 5, 6},
+    {7, 8, 9}
+};
+System.out.println(angka[1][2]); // Output: 6
+
+2. Berikut tiga belas method yang sering digunakan pada class String di Java:
+
+length()
+Digunakan untuk menghitung panjang dari sebuah string.
+
+charAt(int index)
+Mengambil karakter pada posisi tertentu di dalam string.
+
+substring(int beginIndex)
+Mengambil sebagian teks mulai dari index tertentu sampai akhir string.
+
+substring(int begin, int end)
+Mengambil sebagian teks dari posisi begin sampai sebelum end.
+
+toLowerCase()
+Mengubah semua huruf dalam string menjadi huruf kecil.
+
+toUpperCase()
+Mengubah semua huruf dalam string menjadi huruf besar.
+
+contains(String s)
+Mengecek apakah string mengandung kata atau huruf tertentu.
+
+equals(String s)
+Membandingkan dua string apakah isinya sama persis.
+
+equalsIgnoreCase(String s)
+Membandingkan dua string tanpa membedakan huruf besar dan kecil.
+
+replace(String a, String b)
+Mengganti karakter atau kata tertentu di dalam string dengan yang baru.
+
+split(String regex)
+Memecah string menjadi beberapa bagian berdasarkan pemisah tertentu.
+
+trim()
+Menghapus spasi di awal dan akhir string.
+
+concat(String s)
+Menggabungkan dua string menjadi satu.
+
+3. Objek String di Java bersifat immutable, artinya nilai di dalamnya tidak bisa diubah setelah dibuat.
+Setiap kali dilakukan perubahan, Java sebenarnya membuat objek string baru.
+
+Keuntungan dari sifat ini adalah:
+
+Keamanan data (Security) — karena nilai string tidak bisa diubah, data penting seperti password atau URL lebih aman dari modifikasi.
+
+Efisiensi memori (Memory efficiency) — Java menyimpan string di String pool, sehingga string yang sama tidak perlu dibuat ulang, membuat program lebih efisien dan cepat.
